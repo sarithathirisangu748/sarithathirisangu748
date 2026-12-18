@@ -118,12 +118,12 @@ A collection of Python programming exercises and beginner projects.
 ## 📊 GitHub Statistics
 
 <p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=sarithathirisangu748&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sarithathirisangu748\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sarithathirisangu748&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sarithathirisangu748\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
+&#x20; <img src="[https://github-readme-stats.vercel.app/api?username=sarithathirisangu748&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sarithathirisangu748\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
+&#x20; <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sarithathirisangu748&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sarithathirisangu748\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
 </p>
 
 <p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=sarithathirisangu748&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sarithathirisangu748\&theme=tokyonight\&hide_border=true)" width="75%"/>
+&#x20; <img src="[https://streak-stats.demolab.com?user=sarithathirisangu748&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sarithathirisangu748\&theme=tokyonight\&hide_border=true)" width="75%"/>
 </p>
 
 ---
@@ -164,14 +164,14 @@ A collection of Python programming exercises and beginner projects.
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/sarithathirisangu748](https://github.com/sarithathirisangu748)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+&#x20; <a href="[https://github.com/sarithathirisangu748](https://github.com/sarithathirisangu748)">
+&#x20;  <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; </a>
+</p>
 
 ---
 
-\<p align="center">   \<b>✨ Build. Learn. Innovate. Repeat. ✨\</b> \</p>
+<p align="center">  <b>✨ Build. Learn. Innovate. Repeat. ✨</b> </p>
 
-\<p align="center">   Thanks for visiting my profile! 🌸 \</p>
+<p align="center">   Thanks for visiting my profile! 🌸 </p>
